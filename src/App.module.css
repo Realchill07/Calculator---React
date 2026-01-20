@@ -1,0 +1,15 @@
+html {
+  display : flex;
+  justify-content : center;
+  background-color : rgb(68, 66, 66);
+  padding : 49px;
+}
+
+#MainContainer {
+  /* margin-top : 70px; */
+  border : 2px solid black;
+  width : 300px;
+  background-color : rgb(32, 32, 32);
+  border-radius : 5px;
+}
+
